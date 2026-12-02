@@ -13,6 +13,6 @@ const max = 5;
 
 <template>
     <div>
-        <p>Rating: {{ star.repeat(rating) }}{{ emptyStar.repeat(max - rating) }}</p>
+        <p>Rating: {{ star.repeat(rating) }}{{ emptyStar.repeat(max - rating) }}({{ rating }})</p>
     </div>
 </template>
