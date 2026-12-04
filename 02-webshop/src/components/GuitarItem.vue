@@ -3,6 +3,7 @@ import GuitarImage from './GuitarImage.vue';
 import GuitarDescription from './GuitarDescription.vue';
 import GuitarStock from './GuitarStock.vue';
 import GuitarRating from './GuitarRating.vue';
+import CartButton from './CartButton.vue';
 defineProps({
     guitar:{
         type: Object,
@@ -20,6 +21,7 @@ defineProps({
             <GuitarDescription :guitar="guitar"/>
             <GuitarRating :rating="guitar.rating"/>
             <GuitarStock :guitar="guitar"/>
+            <CartButton v-if="guitar.stock > 0" :guitar="guitar"/>
         </div>
     </div>
 </template>
